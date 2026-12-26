@@ -1,0 +1,10 @@
+test_bad_index (test_idr.Tests.test_bad_index) ... ok
+test_fixture (test_idr.Tests.test_fixture) ... ok
+test_truncation (test_idr.Tests.test_truncation) ... ok
+test_headers (test_tools.Tests.test_headers) ... ok
+test_validator (test_tools.Tests.test_validator) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+OK

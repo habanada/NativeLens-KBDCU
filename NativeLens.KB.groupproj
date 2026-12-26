@@ -1,0 +1,60 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{8A6BAAEC-4E93-5397-9C9D-AD8356B33129}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="parser\NativeLensDcuExport.dproj">
+            <Dependencies />
+        </Projects>
+        <Projects Include="parser\NativeLensIdrImport.dproj">
+            <Dependencies />
+        </Projects>
+        <Projects Include="tests\NLKBFixtureApp.dproj">
+            <Dependencies />
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType />
+        <BorlandProject>
+            <Default.Personality />
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="NativeLensDcuExport">
+        <MSBuild Projects="parser\NativeLensDcuExport.dproj" />
+    </Target>
+    <Target Name="NativeLensDcuExport:Clean">
+        <MSBuild Projects="parser\NativeLensDcuExport.dproj" Targets="Clean" />
+    </Target>
+    <Target Name="NativeLensDcuExport:Make">
+        <MSBuild Projects="parser\NativeLensDcuExport.dproj" Targets="Make" />
+    </Target>
+    <Target Name="NativeLensIdrImport">
+        <MSBuild Projects="parser\NativeLensIdrImport.dproj" />
+    </Target>
+    <Target Name="NativeLensIdrImport:Clean">
+        <MSBuild Projects="parser\NativeLensIdrImport.dproj" Targets="Clean" />
+    </Target>
+    <Target Name="NativeLensIdrImport:Make">
+        <MSBuild Projects="parser\NativeLensIdrImport.dproj" Targets="Make" />
+    </Target>
+    <Target Name="NLKBFixtureApp">
+        <MSBuild Projects="tests\NLKBFixtureApp.dproj" />
+    </Target>
+    <Target Name="NLKBFixtureApp:Clean">
+        <MSBuild Projects="tests\NLKBFixtureApp.dproj" Targets="Clean" />
+    </Target>
+    <Target Name="NLKBFixtureApp:Make">
+        <MSBuild Projects="tests\NLKBFixtureApp.dproj" Targets="Make" />
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="NativeLensDcuExport;NativeLensIdrImport;NLKBFixtureApp" />
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="NativeLensDcuExport:Clean;NativeLensIdrImport:Clean;NLKBFixtureApp:Clean" />
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="NativeLensDcuExport:Make;NativeLensIdrImport:Make;NLKBFixtureApp:Make" />
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')" />
+</Project>

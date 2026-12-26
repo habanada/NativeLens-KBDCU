@@ -1,0 +1,60 @@
+# Development area, notes, evidence, test results (not part of the repository)
+/_dev/
+/AGENTS.md
+/CLAUDE.md
+.claude/
+.agents/
+.codex/
+
+# Build output
+/bin/
+/build/
+/dist/
+/results/
+/corpus/
+tests/fixtures/
+build-verify-*/
+
+# Delphi compiler and linker output
+*.dcu
+*.dcp
+*.bpl
+*.exe
+*.dll
+*.obj
+*.o
+*.map
+*.rsm
+*.tds
+*.drc
+*.res
+*.stat
+*.identcache
+*.local
+*.dsk
+*.projdata
+*.delphilsp.json
+
+# IDE history and recovery
+__history/
+__recovery/
+*.~*~
+*.bak
+*.orig
+
+# Python
+__pycache__/
+*.pyc
+
+# Archives, extracted data and generated knowledge bases
+*.zip
+*.7z
+*.rar
+*.jsonl
+*.nlkb
+*.bin
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,186 @@
+{
+  "databases": [
+    {
+      "file": "syskb2.bin",
+      "sha256": "3f46097779581d508bc9fb6aa7ef16829b01680e06ef2864f05c41e5f0eaf958",
+      "counts": {
+        "module": 1,
+        "constant": 48,
+        "type": 81,
+        "variable": 53,
+        "routine": 405
+      }
+    },
+    {
+      "file": "syskb2005.bin",
+      "sha256": "dcdae2ea2e6c7e11918cf8cecc5b8d537b2dad4e0de919bfbc46dc02fd9ce18e",
+      "counts": {
+        "module": 2,
+        "constant": 249,
+        "type": 214,
+        "variable": 58,
+        "routine": 680
+      }
+    },
+    {
+      "file": "syskb2006.bin",
+      "sha256": "dabd8f394240b312b35f9000a4d7fc4484e8f01897962cd76a9a407029ec3760",
+      "counts": {
+        "module": 2,
+        "constant": 282,
+        "type": 228,
+        "variable": 61,
+        "routine": 727
+      }
+    },
+    {
+      "file": "syskb2007.bin",
+      "sha256": "bd486e271619f0c3a96f1ae2bd3e92339f60c735c0917e4dc4eb5dd5e40aeebf",
+      "counts": {
+        "module": 2,
+        "constant": 286,
+        "type": 228,
+        "variable": 62,
+        "routine": 729
+      }
+    },
+    {
+      "file": "syskb2009.bin",
+      "sha256": "bc1056cec4a52f2a5949ecb8a83143633bcb5c954110459534784219df1231f1",
+      "counts": {
+        "module": 2,
+        "constant": 308,
+        "type": 261,
+        "variable": 69,
+        "routine": 921
+      }
+    },
+    {
+      "file": "syskb2010.bin",
+      "sha256": "dc7258aea46dd23b86ad903033847f78e978fadfdd2a02fcaab4837b62a72d08",
+      "counts": {
+        "module": 2,
+        "constant": 330,
+        "type": 290,
+        "variable": 77,
+        "routine": 967
+      }
+    },
+    {
+      "file": "syskb2011.bin",
+      "sha256": "6bd5eabba1c3b43f7a415a8672a805fc26fad0dc14e5158a9ffef7a5feaff3df",
+      "counts": {
+        "module": 2,
+        "constant": 339,
+        "type": 313,
+        "variable": 76,
+        "routine": 995
+      }
+    },
+    {
+      "file": "syskb2012.bin",
+      "sha256": "178c49aaf71aca5f6a768643429d9873cd17e45554bf513fdf4c7ad3c614919e",
+      "counts": {
+        "module": 2,
+        "constant": 361,
+        "type": 375,
+        "variable": 82,
+        "routine": 1052
+      }
+    },
+    {
+      "file": "syskb2013.bin",
+      "sha256": "be2067fbeb07f87fd66e353ed5cd4507add56352e1990aefa95f7ef94c04cd71",
+      "counts": {
+        "module": 2,
+        "constant": 403,
+        "type": 460,
+        "variable": 82,
+        "routine": 1227
+      }
+    },
+    {
+      "file": "syskb2014.bin",
+      "sha256": "6d15915d2b7eae80320dcd6df66b7b94ba452db12168085300feb95cd768a594",
+      "counts": {
+        "module": 2,
+        "constant": 394,
+        "type": 451,
+        "variable": 82,
+        "routine": 1195
+      }
+    },
+    {
+      "file": "syskb3.bin",
+      "sha256": "5c598d7b774369ebefc70a63a54b7e3ff48e6dfa38d156f2da514ac481510388",
+      "counts": {
+        "module": 2,
+        "constant": 78,
+        "type": 112,
+        "variable": 55,
+        "routine": 514
+      }
+    },
+    {
+      "file": "syskb4.bin",
+      "sha256": "460ff4c82f1f1038088dbb27b1be081f019fae09ee0775e029196157bcdff84d",
+      "counts": {
+        "module": 2,
+        "constant": 197,
+        "type": 142,
+        "variable": 61,
+        "routine": 587
+      }
+    },
+    {
+      "file": "syskb5.bin",
+      "sha256": "7c0f6e19f734876aa65de18a56032c2cb7416c8e7b5d41a2acdf0a2892171e28",
+      "counts": {
+        "module": 2,
+        "constant": 203,
+        "type": 145,
+        "variable": 61,
+        "routine": 607
+      }
+    },
+    {
+      "file": "syskb6.bin",
+      "sha256": "af475452d91ce49b63d9c5538d389a13db3129a52d60843bda367ecac2f3f80d",
+      "counts": {
+        "module": 2,
+        "constant": 236,
+        "type": 208,
+        "variable": 58,
+        "routine": 639
+      }
+    },
+    {
+      "file": "syskb7.bin",
+      "sha256": "9ca430f838464bcc5eff3d50fd63d6786a941e130ee4db16df3de234fe316213",
+      "counts": {
+        "module": 2,
+        "constant": 245,
+        "type": 213,
+        "variable": 57,
+        "routine": 588
+      }
+    }
+  ],
+  "totals": {
+    "module": 29,
+    "constant": 3959,
+    "type": 3721,
+    "variable": 994,
+    "routine": 11833
+  },
+  "diagnostics": {
+    "missing_fixup_payload": 6,
+    "routines_with_code": 11725,
+    "routines_with_trailing_raw": 405,
+    "routines_with_args": 8178,
+    "candidate_eligible": 5174,
+    "outside_fixup_records": 28
+  },
+  "negative_tests": 75,
+  "validation": "Independent Python structural reader; native Pascal code not compiled"
+}
